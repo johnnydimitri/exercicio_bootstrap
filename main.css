@@ -1,7 +1,4 @@
-time {
-    display: block;
+.container button {
+    margin-top: 16px;
 }
 
-.post {
-    margin-bottom: 24px;
-}
